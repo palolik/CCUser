@@ -1,14 +1,14 @@
-// Firebase web config for project "cloudcompany-dbc36". These values are
-// public (they identify the project, they don't grant access). Keep them in
-// sync with public/firebase-messaging-sw.js.
+// Firebase web config for project "cc-ecosystem" (shared across Cloud
+// Company's apps/sites). These values are public (they identify the
+// project, they don't grant access). Keep them in sync with
+// public/firebase-messaging-sw.js.
 export const firebaseConfig = {
-  apiKey: "AIzaSyC4Kqqq6hMdg8XBudiOPeDUIyVSQXA1FHM",
-  authDomain: "cloudcompany-dbc36.firebaseapp.com",
-  projectId: "cloudcompany-dbc36",
-  storageBucket: "cloudcompany-dbc36.firebasestorage.app",
-  messagingSenderId: "591914584119",
-  appId: "1:591914584119:web:2386faf825e424adb157b2",
-  measurementId: "G-JPCGJN9LYN",
+  apiKey: "AIzaSyBu8wzueRcDo4pOtspxuYBZl2RwIvOcw-Y",
+  authDomain: "cc-ecosystem.firebaseapp.com",
+  projectId: "cc-ecosystem",
+  storageBucket: "cc-ecosystem.firebasestorage.app",
+  messagingSenderId: "12106742267",
+  appId: "1:12106742267:web:7f8b5ec35f175e6bda335e",
 };
 
 // Web Push certificate key pair (public key) from Firebase console >

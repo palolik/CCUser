@@ -3,12 +3,12 @@
 // Config must match src/config/firebase.js.
 const FIREBASE_VERSION = "13.0.0";
 const config = {
-  apiKey: "AIzaSyC4Kqqq6hMdg8XBudiOPeDUIyVSQXA1FHM",
-  authDomain: "cloudcompany-dbc36.firebaseapp.com",
-  projectId: "cloudcompany-dbc36",
-  storageBucket: "cloudcompany-dbc36.firebasestorage.app",
-  messagingSenderId: "591914584119",
-  appId: "1:591914584119:web:2386faf825e424adb157b2",
+  apiKey: "AIzaSyBu8wzueRcDo4pOtspxuYBZl2RwIvOcw-Y",
+  authDomain: "cc-ecosystem.firebaseapp.com",
+  projectId: "cc-ecosystem",
+  storageBucket: "cc-ecosystem.firebasestorage.app",
+  messagingSenderId: "12106742267",
+  appId: "1:12106742267:web:7f8b5ec35f175e6bda335e",
 };
 
 // Registered before importScripts so it runs instead of Firebase's own click
